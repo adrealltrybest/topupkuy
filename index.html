@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TopUpKuy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>TopUp<span>Kuy</span></b><a href="#cek">Cek Pesanan</a></header>
+
+<section class="hero">
+  <small>TOP UP GAME CEPAT</small>
+  <h1>Top up game<br><em>tanpa ribet.</em></h1>
+  <p>Pilih game → masukkan ID → pilih nominal → buat pesanan.</p>
+</section>
+
+<section>
+<h2>Pilih Game</h2>
+<div id="games" class="games"></div>
+</section>
+
+<section id="checkout" class="hide">
+<div class="card">
+<button class="back" onclick="hideCheckout()">← Kembali</button>
+<h2 id="gameName"></h2>
+<label>User ID</label><input id="uid" placeholder="Masukkan User ID">
+<label>Server ID <small>(jika diperlukan)</small></label><input id="sid" placeholder="Contoh: 1234">
+<label>Nominal</label><div id="nominals" class="nominals"></div>
+<label>Pembayaran</label>
+<select id="pay"><option>QRIS</option><option>DANA</option><option>GoPay</option><option>OVO</option></select>
+<div class="total"><span>Total</span><b id="price">Rp0</b></div>
+<button class="main" onclick="makeOrder()">Buat Pesanan</button>
+</div>
+</section>
+
+<section id="cek">
+<div class="card">
+<h2>Cek Pesanan</h2>
+<div class="check"><input id="orderId" placeholder="Masukkan ID pesanan"><button class="main" onclick="check()">Cek</button></div>
+<div id="result"></div>
+</div>
+</section>
+
+<footer>TopUpKuy © 2026 · Demo</footer>
+<script src="app.js"></script>
+</body>
+</html>
